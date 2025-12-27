@@ -1,0 +1,22 @@
+export const data = [
+  { "id": 1, "title": "Buy groceries", "complete": false },
+  { "id": 2, "title": "Take out the trash", "complete": true },
+  { "id": 3, "title": "Finish React Native project", "complete": false },
+  { "id": 4, "title": "Clean the bedroom", "complete": false },
+  { "id": 5, "title": "Pay electricity bill", "complete": true },
+  { "id": 6, "title": "Study JavaScript functions", "complete": false },
+  { "id": 7, "title": "Go for evening walk", "complete": true },
+  { "id": 8, "title": "Wash clothes", "complete": false },
+  { "id": 9, "title": "Prepare lunch", "complete": true },
+  { "id": 10, "title": "Call the plumber", "complete": false },
+  { "id": 11, "title": "Practice coding", "complete": false },
+  { "id": 12, "title": "Meditation session", "complete": true },
+  { "id": 13, "title": "Clean workspace", "complete": false },
+  { "id": 14, "title": "Backup mobile data", "complete": false },
+  { "id": 15, "title": "Read 10 pages of a book", "complete": true },
+  { "id": 16, "title": "Organize files", "complete": false },
+  { "id": 17, "title": "Buy vegetables", "complete": true },
+  { "id": 18, "title": "Check emails", "complete": false },
+  { "id": 19, "title": "Update resume", "complete": false },
+  { "id": 20, "title": "Drink 3L of water", "complete": true }
+]
